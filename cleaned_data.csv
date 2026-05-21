@@ -1,0 +1,11 @@
+Product,Category,Sales,Profit,Quantity,Region
+Laptop,Electronics,50000,8000,5,East
+Phone,Electronics,30000,5000,10,West
+Table,Furniture,15000,2000,3,South
+Chair,Furniture,12000,1500,6,North
+Printer,Electronics,20000,3000,4,East
+Bookcase,Furniture,18000,2500,2,West
+Tablet,Electronics,25000,4000,7,South
+Sofa,Furniture,35000,6000,2,North
+Monitor,Electronics,22000,3500,5,East
+Desk,Furniture,17000,2200,3,West
